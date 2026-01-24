@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Social Network</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+    <!-- Profile -->
+    <div class="profile">
+        <img src="https://via.placeholder.com/80">
+        <h3 id="username">Sheikh Muneeb</h3>
+        <select id="privacy">
+            <option value="public">Public</option>
+            <option value="friends">Friends Only</option>
+        </select>
+    </div>
+
+    <!-- Create Post -->
+    <div class="create-post">
+        <textarea id="postText" placeholder="What's on your mind?"></textarea>
+        <input type="file" id="postImage">
+        <button onclick="createPost()">Post</button>
+    </div>
+
+    <!-- Notifications -->
+    <div class="notifications">
+        <h4>🔔 Notifications</h4>
+        <ul id="notificationList"></ul>
+    </div>
+
+    <!-- Friend Requests -->
+    <div class="friends">
+        <h4>👥 Friend Requests</h4>
+        <button onclick="sendFriendRequest()">Send Request</button>
+        <ul id="friendList"></ul>
+    </div>
+
+    <!-- Feed -->
+    <div class="feed" id="feed"></div>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
