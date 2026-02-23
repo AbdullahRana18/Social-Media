@@ -1,42 +1,55 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <title>Social Network</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
 <div class="app">
 
-    <!-- Profile -->
-    <div class="profile">
-        <img src="https://via.placeholder.com/80">
-        <h3 id="username">Sheikh Muneeb</h3>
-        <select id="privacy">
-            <option value="public">Public</option>
-            <option value="friends">Friends Only</option>
-        </select>
+    <!-- Profile & Privacy -->
+    <div class="profile-card">
+        <div class="profile-header">
+            <img src="https://via.placeholder.com/64" alt="Profile" class="avatar" />
+            <div class="user-info">
+                <h3 id="username">Abdullah</h3>
+                <select id="privacy">
+                    <option value="public">Public</option>
+                    <option value="friends">Friends Only</option>
+                </select>
+            </div>
+        </div>
     </div>
 
     <!-- Create Post -->
-    <div class="create-post">
-        <textarea id="postText" placeholder="What's on your mind?"></textarea>
-        <input type="file" id="postImage">
-        <button onclick="createPost()">Post</button>
+    <div class="create-post card">
+        <textarea id="postText" placeholder="What's on your mind, Abdullah?"></textarea>
+        <div class="post-actions">
+            <label class="image-upload">
+                📷 <input type="file" id="postImage" accept="image/*" />
+            </label>
+            <button onclick="createPost()">Post</button>
+        </div>
     </div>
 
-    <!-- Notifications -->
-    <div class="notifications">
-        <h4>🔔 Notifications</h4>
-        <ul id="notificationList"></ul>
-    </div>
+    <div class="side-container">
 
-    <!-- Friend Requests -->
-    <div class="friends">
-        <h4>👥 Friend Requests</h4>
-        <button onclick="sendFriendRequest()">Send Request</button>
-        <ul id="friendList"></ul>
+        <!-- Notifications -->
+        <div class="card notifications">
+            <h4>🔔 Notifications</h4>
+            <ul id="notificationList"></ul>
+        </div>
+
+        <!-- Friend Requests / Friends -->
+        <div class="card friends">
+            <h4>👥 Friends</h4>
+            <button onclick="sendFriendRequest()">Send Demo Request</button>
+            <ul id="friendList"></ul>
+        </div>
+
     </div>
 
     <!-- Feed -->
